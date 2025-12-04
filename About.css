@@ -1,0 +1,201 @@
+/* Reset */
+* { margin: 0; 
+    padding: 0;
+     box-sizing:border-box; 
+    }
+
+    .site-header {
+    
+  position:fixed ;
+  top: 0px;
+  left: 0;
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  background:#00000070;
+  align-items: center;
+}
+
+.site-header .logo {
+  font-size: 35px;
+  font-weight: bold;
+  color: #d91e18;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.site-header .logo span {
+  color: #fff;
+}
+
+.site-header nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 20px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+nav a:hover{
+    transition: 1s;
+    transform: scaleZ(1.1);
+   color: purple;
+  text-decoration: underline;
+  
+}
+    
+.pink{
+
+    height: 100vh;
+    width: 100vw;
+    background: url(/images/bannerop.webp) no-repeat;
+}
+  @font-face {
+        font-family: 'Bigbesty';
+        src: url('/font/Bigbesty.otf') format('opentype');
+        background-size: cover;
+    }
+
+    
+
+
+    h1 {
+        font-family: 'Bigbesty', cursive;
+        height: 90vh;
+        width: 35vw;
+        font-size: 50px;
+       margin-left: 50px;
+      align-content: center;
+      color: white;
+      /* background: red; */
+      transform: scaleY(1.2);
+ 
+   }
+
+   .abt1{
+        /* background: red; */
+        display: flex;
+        /* background: red; */
+        align-content: center;
+        justify-content: center;
+        margin-top: 30px;
+        /* background: rebeccapurple; */
+    }
+.ab1 img{
+    margin-top: 30px;
+    width: 40vw;
+    height: 150px;
+}
+
+p{
+    color: black;
+    font-size: 25px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+.ab1 video{
+    width:600px ;
+    height: 450px;
+    align-content: center;
+    margin-top: 40px;
+    overflow: hidden;
+    
+}
+.ab1{
+    /* background: purple; */
+    /* border: 3px solid red; */
+    width: 50%;
+    margin-left: 40px;
+}
+
+.ab2{
+    width: 50%;
+    margin-left: 30px;
+}
+.ab2 img{
+    width:550px ;
+    height: 350px;
+    align-content: center;
+    margin-top: 40px;
+    
+}
+
+.ab1 p{
+    margin-top: 80px;
+       font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color: rgb(102, 101, 101);
+    }
+.ab1 span{
+    font-size: 25px;
+    margin-top: 90px;
+    /* background: powderblue; */
+       font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color: rgb(102, 101, 101);
+    }
+
+.ab2 p{
+    margin-top: 30px;
+       font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color: rgb(102, 101, 101);
+    }
+.last p{
+    font-size: 25px;
+    margin-top: 50px;
+       font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color: rgb(102, 101, 101);
+    }
+.lone{
+    display: flex;
+    margin-top: 30px;
+           font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color: rgb(102, 101, 101);
+
+}
+
+.l{
+    width: 50%;
+    /* background: red; */
+    margin-left: 40px;
+}
+.n{
+    width: 50%;
+    /* background: purple; */
+    margin-left: 30px;
+}
+.l p{
+    margin-top: 20px;
+    color: rgb(102, 101, 101);
+
+}
+.icon{
+    margin-top: 30px;
+    font-size: 50px;
+}
+h7{
+    font-weight: bolder;
+    font-size: 20px;
+           font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color: rgb(76, 75, 75);
+
+}
+footer{
+ background:linear-gradient( to right, purple,rgb(224, 118, 136) 20%);
+  /* padding: 15px; */
+  text-align: center;
+  font-size: 14px;
+  margin-top: 30px;
+  justify-content: end;
+  align-content: center;
+  color: white;
+  height: 50px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+a{
+    color:palevioletred;
+}
+a :hover{
+    transform: scaleX(1.1);
+    color: pink
+}
